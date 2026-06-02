@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="text-center">
+    <h2 class="display-4">Đăng Nhập</h2>
+    <br />
+
+    <form method="post" action="/Account/Login">
+        <div>
+            <label>Username: </label>
+            <input type="text" name="username" required />
+        </div>
+        <br />
+        <div>
+            <label>Password: </label>
+            <input type="password" name="password" required />
+        </div>
+        <br />
+        <button type="submit" class="btn btn-primary">Login</button>
+    </form>
+</div>
